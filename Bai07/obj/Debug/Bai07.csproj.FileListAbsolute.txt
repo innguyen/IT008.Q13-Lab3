@@ -1,0 +1,11 @@
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\bin\Debug\Bai07.exe.config
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\bin\Debug\Bai07.exe
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\bin\Debug\Bai07.pdb
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\obj\Debug\Bai07.csproj.AssemblyReference.cache
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\obj\Debug\Bai07.Form1.resources
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\obj\Debug\Bai07.Properties.Resources.resources
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\obj\Debug\Bai07.csproj.GenerateResource.cache
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\obj\Debug\Bai07.csproj.CoreCompileInputs.cache
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\obj\Debug\Bai07.exe
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\obj\Debug\Bai07.pdb
+C:\Users\buitr\source\repos\lab2\Lab4_TQ\Bai07\obj\Debug\Bai07.exe.config

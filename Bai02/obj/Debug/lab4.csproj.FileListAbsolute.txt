@@ -1,0 +1,11 @@
+C:\Users\buitr\source\repos\lab2\lab4\obj\Debug\lab4.csproj.AssemblyReference.cache
+C:\Users\buitr\source\repos\lab2\lab4\obj\Debug\lab4.Form1.resources
+C:\Users\buitr\source\repos\lab2\lab4\obj\Debug\lab4.Properties.Resources.resources
+C:\Users\buitr\source\repos\lab2\lab4\obj\Debug\lab4.csproj.GenerateResource.cache
+C:\Users\buitr\source\repos\lab2\lab4\obj\Debug\lab4.csproj.CoreCompileInputs.cache
+C:\Users\buitr\source\repos\lab2\lab4\bin\Debug\lab4.exe.config
+C:\Users\buitr\source\repos\lab2\lab4\bin\Debug\lab4.exe
+C:\Users\buitr\source\repos\lab2\lab4\bin\Debug\lab4.pdb
+C:\Users\buitr\source\repos\lab2\lab4\obj\Debug\lab4.exe
+C:\Users\buitr\source\repos\lab2\lab4\obj\Debug\lab4.pdb
+C:\Users\buitr\source\repos\lab2\lab4\obj\Debug\lab4.exe.config
